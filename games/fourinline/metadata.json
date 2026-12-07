@@ -43,6 +43,7 @@
                 "Name[sv]": "Carl Schwan",
                 "Name[tr]": "Carl Schwan",
                 "Name[uk]": "Carl Schwan",
+                "Name[uz]": "Carl Schwan",
                 "Name[zh_CN]": "Carl Schwan",
                 "Name[zh_TW]": "Carl Schwan"
             }
@@ -87,6 +88,7 @@
         "Name[sv]": "Förbind fyra-spel",
         "Name[tr]": "Dördü Birleştir",
         "Name[uk]": "Гра «З'єднати чотири»",
+        "Name[uz]": "Törtlikni ula öyini",
         "Name[zh_CN]": "四子棋",
         "Name[zh_TW]": "四子棋",
         "Version": "2.0"
