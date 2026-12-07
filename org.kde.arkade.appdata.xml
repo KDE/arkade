@@ -42,6 +42,7 @@
   <name xml:lang="sv">Arkad</name>
   <name xml:lang="tr">Arkade</name>
   <name xml:lang="uk">Arkade</name>
+  <name xml:lang="uz">Arkade</name>
   <name xml:lang="zh-CN">Arkade</name>
   <name xml:lang="zh-TW">Arkade</name>
   <summary>A collection of games</summary>
@@ -86,6 +87,7 @@
   <summary xml:lang="tr">Oyun Koleksiyonu</summary>
   <summary xml:lang="ug">ئويۇن توپلىمى</summary>
   <summary xml:lang="uk">Збірка ігор</summary>
+  <summary xml:lang="uz">Öyinlar töplami</summary>
   <summary xml:lang="zh-CN">游戏集合</summary>
   <summary xml:lang="zh-TW">遊戲集合</summary>
   <metadata_license>CC0-1.0</metadata_license>
@@ -136,6 +138,7 @@
     <p xml:lang="sv">Samling av arkadspel och klassiska spel</p>
     <p xml:lang="tr">Oyun salonu oyunları ve klasik oyunlar koleksiyonu</p>
     <p xml:lang="uk">Збірка аркадних та класичних ігор.</p>
+    <p xml:lang="uz">Arkada va klassik öyinlar töplami.</p>
     <p xml:lang="zh-CN">街机和经典游戏集合。</p>
     <p xml:lang="zh-TW">一些街機/經典遊戲的集合。</p>
   </description>
